@@ -1,6 +1,44 @@
-<!-- <p>signals works!</p> -->
-<div class="d-flex justify-content-center align-items-center pt-3">
-    <button type="button" class="btn btn-danger" (click)="decrement()">-</button>
-    <span class="p-3">{{ count() }}</span>
-    <button type="button" class="btn btn-success" (click)="increment()">+</button>
-</div>
+<header class="text-center py-2 signals-header">
+    <h1 class="display-5 fw-semibold text-white mb-0 signals-title">Signals</h1>
+</header>
+
+<main class="container-fluid text-center px-3 px-md-5 py-5 mx-auto signals-main">
+    <h5 class="fw-normal text-body-secondary lh-lg text-justify mb-4 signals-text">
+        A <span class="fw-bold signals-keyword">Signal</span>
+        is a way to store a value in Angular. When that value changes, Angular automatically notifies the parts of the application that are using it.
+    </h5>
+
+    <section class="mx-auto text-start py-4 signals-faq">
+        <h4 class="fw-semibold mb-2 faq-title">Do Signals replace Change Detection?</h4>
+        <p class="mb-2 text-justify">
+            <span class="fw-semibold">No, Signals do not replace Change Detection.</span>
+        </p>
+        <p class="text-body-secondary lh-base mb-4 text-justify">
+            Signals just make it easier for Angular to know which data has changed and which part of the UI needs to be updated.
+        </p>
+
+        <div class="row g-3 mb-4">
+            <div class="col-md-6">
+                <h6 class="fw-bold fw-semibold mb-1">Without Signals</h6>
+                <p class="text-body-secondary mb-0 text-justify">- Angular checks the component to find what has changed.</p>
+            </div>
+            <div class="col-md-6">
+                <h6 class="fw-bold fw-semibold mb-1">With Signals</h6>
+                <p class="text-body-secondary mb-0 text-justify">- Angular knows which parts of the UI depend on the changed data.</p>
+            </div>
+        </div>
+
+        <div>
+            <h6 class="fw-bold text-uppercase small mb-1 simple-words-title">In simple words</h6>
+            <p class="text-body-secondary mb-0 text-justify">
+                - Signals help Angular update the UI more efficiently, but Angular's Change Detection still works behind the scenes.
+            </p>
+        </div>
+    </section>
+
+    <div class="d-flex justify-content-center align-items-center gap-3 pt-3">
+        <button type="button" class="btn btn-danger rounded-circle shadow-sm counter-btn" (click)="decrement()">-</button>
+        <span class="p-3 fw-bold counter-value">{{ count() }}</span>
+        <button type="button" class="btn btn-success rounded-circle shadow-sm counter-btn" (click)="increment()">+</button>
+    </div>
+</main>
