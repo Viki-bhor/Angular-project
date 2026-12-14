@@ -1,0 +1,63 @@
+:host {
+  display: block;
+  min-height: 100vh;
+  background-color: #f4f6fb;
+}
+
+.signals-header {
+  background-image: linear-gradient(135deg, #f0060b 0%, #cc26d5 50%, #7702ff 100%);
+}
+
+.signals-title {
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-shadow: 0 2px 12px rgba(60, 0, 90, 0.35);
+}
+
+.text-justify {
+  text-align: justify;
+}
+
+.signals-main {
+  max-width: 1200px;
+}
+
+.signals-keyword {
+  background-image: linear-gradient(135deg, #f0060b 0%, #cc26d5 50%, #7702ff 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.signals-faq {
+  border-top: 1px solid #e3e6ef;
+}
+
+.faq-title {
+  background-image: linear-gradient(135deg, #f0060b 0%, #cc26d5 50%, #7702ff 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.compare-signals-title {
+  color: #a01fb0;
+}
+
+.simple-words-title {
+  color: #7702ff;
+  letter-spacing: 0.06em;
+}
+
+.counter-btn {
+  width: 3.25rem;
+  height: 3.25rem;
+  font-size: 1.5rem;
+  line-height: 1;
+}
+
+.counter-value {
+  min-width: 5rem;
+  font-size: 3rem;
+  font-variant-numeric: tabular-nums;
+}
